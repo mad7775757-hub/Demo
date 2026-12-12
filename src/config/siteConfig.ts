@@ -1,0 +1,289 @@
+export interface ServiceItem {
+  id: string;
+  title: string;
+  shortTitle: string;
+  description: string;
+  image: string;
+  imageAlt: string;
+  tankTypes: string[];
+  scope: string[];
+  typicalDuration: string;
+}
+
+export interface ProcessStep {
+  stepNumber: string;
+  title: string;
+  description: string;
+}
+
+export interface GalleryItem {
+  id: string;
+  title: string;
+  category: 'Tank Cleaning' | 'Equipment' | 'Comparison';
+  caption: string;
+  image?: string;
+  imageAlt: string;
+  isEquipmentPlate?: boolean;
+  isComparison?: boolean;
+}
+
+export interface FaqItem {
+  id: string;
+  question: string;
+  answer: string;
+}
+
+/**
+ * Centralized business contact configuration.
+ * Replace demo phone/email values here to update across the entire site.
+ */
+export const SITE_CONFIG = {
+  businessName: 'AquaCare Tank Cleaning',
+  brandShort: 'AquaCare',
+  tagline: 'Clean Water Starts With a Clean Tank.',
+  location: 'Lucknow, Uttar Pradesh, India',
+  city: 'Lucknow',
+  phoneDisplay: '+91 98765 43210',
+  phoneHref: 'tel:+919876543210',
+  whatsappDigits: '919876543210',
+  email: 'hello@aquacaretank.in',
+  emailHref: 'mailto:hello@aquacaretank.in',
+  workingHours: 'Monday – Sunday, 8:00 AM – 8:00 PM',
+  defaultWhatsappMessage:
+    'Hello AquaCare, I would like to enquire about your water tank cleaning services.',
+  isDemoNotice: 'Demo contact details for Lucknow service demonstration.',
+} as const;
+
+export function buildWhatsappUrl(customMessage?: string): string {
+  const message = customMessage ?? SITE_CONFIG.defaultWhatsappMessage;
+  return `https://wa.me/${SITE_CONFIG.whatsappDigits}?text=${encodeURIComponent(message)}`;
+}
+
+export const HERO_IMAGE = {
+  src: '/src/assets/images/hero_technician_tank_1797095621515.jpg',
+  alt: 'Water tank technician cleaning a residential overhead water storage tank on a rooftop in Lucknow',
+};
+
+export const SERVICES: ServiceItem[] = [
+  {
+    id: 'overhead-tank-cleaning',
+    title: 'Overhead Water Tank Cleaning',
+    shortTitle: 'Overhead Tank Cleaning',
+    description:
+      'Cleaning and removal of accumulated dirt and deposits from overhead water tanks.',
+    image: '/src/assets/images/service_overhead_tank_1797095620507.jpg',
+    imageAlt:
+      'Technician rinsing the interior of an open rooftop overhead plastic water tank with a spray wand',
+    tankTypes: [
+      'Rooftop plastic / polymer tanks (500 L to 5,000 L+)',
+      'Loft and terrace-mounted water tanks',
+      'Overhead concrete storage tanks',
+    ],
+    scope: [
+      'Draining remaining water and clearing settled sludge from the tank floor',
+      'Scrubbing interior walls, corners, and lid surfaces with non-abrasive brushes',
+      'High-pressure rinsing and final check of inlet, outlet, and overflow fittings',
+    ],
+    typicalDuration: 'Typically 60 to 90 minutes per standard residential tank',
+  },
+  {
+    id: 'underground-tank-cleaning',
+    title: 'Underground Water Tank Cleaning',
+    shortTitle: 'Underground Tank Cleaning',
+    description:
+      'Thorough cleaning of underground water storage tanks.',
+    image: '/src/assets/images/service_underground_tank_1797095622491.jpg',
+    imageAlt:
+      'Underground concrete sump water tank with open access hatch, dewatering pump, and work lighting',
+    tankTypes: [
+      'Residential courtyard concrete sumps',
+      'Basement water storage reservoirs',
+      'Sub-surface masonry and RCC storage tanks',
+    ],
+    scope: [
+      'Controlled dewatering using a submersible pump and sludge extraction',
+      'Manual and pressurized cleaning of concrete walls, floor, and access ladders',
+      'Clean-water rinse, residue removal, and tidy cover closure',
+    ],
+    typicalDuration: 'Typically 90 to 150 minutes depending on sump capacity and access',
+  },
+  {
+    id: 'apartment-society-cleaning',
+    title: 'Apartment & Society Tank Cleaning',
+    shortTitle: 'Apartment & Society Tanks',
+    description:
+      'Water tank cleaning services for residential societies and apartment buildings.',
+    image: '/src/assets/images/service_apartment_society_1797095622711.jpg',
+    imageAlt:
+      'Row of interconnected overhead water storage tanks on a multi-storey residential apartment building terrace',
+    tankTypes: [
+      'Multi-tank terrace batteries for residential blocks',
+      'Shared underground society reservoirs',
+      'Tower-wise overhead distribution tanks',
+    ],
+    scope: [
+      'Scheduled tank-by-tank cleaning planned with society management to minimize supply disruption',
+      'Coordinated dewatering, wall scrubbing, and high-pressure rinsing across linked tanks',
+      'Post-cleaning inspection of tank lids and surrounding terrace piping area',
+    ],
+    typicalDuration: 'Planned per block schedule based on tank count and capacity',
+  },
+  {
+    id: 'commercial-tank-cleaning',
+    title: 'Commercial Tank Cleaning',
+    shortTitle: 'Commercial Tank Cleaning',
+    description:
+      'Cleaning solutions for offices, shops and commercial properties.',
+    image: '/src/assets/images/service_commercial_tank_1797095621902.jpg',
+    imageAlt:
+      'Commercial building water storage utility room with large industrial storage tanks and neat manifold piping',
+    tankTypes: [
+      'Office building overhead and utility room tanks',
+      'Shops, clinics, showrooms, and small commercial establishments',
+      'Stainless steel, panel, and concrete commercial storage tanks',
+    ],
+    scope: [
+      'Flexible early-morning or off-peak scheduling to avoid disrupting business hours',
+      'Systematic draining, interior deposit removal, and clean-water flushing',
+      'Clean site handover around utility rooms, valves, and floor drains',
+    ],
+    typicalDuration: 'Scheduled based on tank volume and commercial operating hours',
+  },
+];
+
+export const WHY_CHOOSE_POINTS = [
+  {
+    number: '01',
+    title: 'Organized cleaning process',
+    description:
+      'Every visit follows a clear four-part workflow from initial inspection to final tidiness check, so work stays predictable and structured.',
+  },
+  {
+    number: '02',
+    title: 'Suitable cleaning approach for different tank types',
+    description:
+      'Plastic rooftop tanks, concrete sumps, and multi-tank manifolds each require appropriate tools and non-abrasive handling.',
+  },
+  {
+    number: '03',
+    title: 'Convenient appointment scheduling',
+    description:
+      'Appointments are available seven days a week between 8:00 AM and 8:00 PM across Lucknow, helping you plan around household or office water usage.',
+  },
+  {
+    number: '04',
+    title: 'Residential and commercial service options',
+    description:
+      'From individual home overhead tanks to multi-storey residential societies and commercial premises, service scope is matched to the property.',
+  },
+];
+
+export const PROCESS_STEPS: ProcessStep[] = [
+  {
+    stepNumber: '01',
+    title: 'Inspection',
+    description: 'Understand the tank type, size and cleaning requirements.',
+  },
+  {
+    stepNumber: '02',
+    title: 'Preparation',
+    description: 'Prepare the work area and equipment.',
+  },
+  {
+    stepNumber: '03',
+    title: 'Cleaning',
+    description: 'Remove accumulated dirt and clean the tank surfaces.',
+  },
+  {
+    stepNumber: '04',
+    title: 'Final Check',
+    description: 'Review the completed work and ensure the area is left tidy.',
+  },
+];
+
+export const GALLERY_ITEMS: GalleryItem[] = [
+  {
+    id: 'gallery-overhead',
+    title: 'Overhead tank cleaning',
+    category: 'Tank Cleaning',
+    caption:
+      'Illustrative demo view: rinsing interior walls of a residential rooftop overhead water tank.',
+    image: '/src/assets/images/service_overhead_tank_1797095620507.jpg',
+    imageAlt:
+      'Illustrative photo of overhead rooftop water tank interior being rinsed with a spray wand',
+  },
+  {
+    id: 'gallery-underground',
+    title: 'Underground tank cleaning',
+    category: 'Tank Cleaning',
+    caption:
+      'Illustrative demo view: dewatering setup and lighting at an underground concrete sump tank.',
+    image: '/src/assets/images/service_underground_tank_1797095622491.jpg',
+    imageAlt:
+      'Illustrative photo of an underground concrete water sump tank prepared with a submersible pump and work light',
+  },
+  {
+    id: 'gallery-inspection',
+    title: 'Technician inspecting a water tank',
+    category: 'Tank Cleaning',
+    caption:
+      'Illustrative demo view: technician checking tank interior condition and fittings during cleaning.',
+    image: '/src/assets/images/hero_technician_tank_1797095621515.jpg',
+    imageAlt:
+      'Illustrative photo of a technician inspecting and cleaning a residential water tank on a rooftop',
+  },
+  {
+    id: 'gallery-equipment',
+    title: 'Cleaning equipment',
+    category: 'Equipment',
+    caption:
+      'Illustrative equipment overview: standard tools prepared for dewatering, surface scrubbing, and rinsing.',
+    imageAlt:
+      'Illustrative diagram of water tank cleaning equipment including submersible pump, high-pressure washer, wet vacuum, and soft brushes',
+    isEquipmentPlate: true,
+  },
+  {
+    id: 'gallery-before-after',
+    title: 'Before and after cleaning comparison',
+    category: 'Comparison',
+    caption:
+      'Illustrative demo comparison: left shows settled silt deposits prior to cleaning; right shows cleaned concrete surfaces after rinsing.',
+    image: '/src/assets/images/gallery_before_after_tank_1797095623705.jpg',
+    imageAlt:
+      'Illustrative split comparison showing a concrete water tank interior before cleaning with sediment on the left and clean rinsed walls on the right',
+    isComparison: true,
+  },
+];
+
+export const FAQ_ITEMS: FaqItem[] = [
+  {
+    id: 'faq-frequency',
+    question: 'How often should a water tank be cleaned?',
+    answer:
+      'For most homes and residential buildings, cleaning water storage tanks every 6 months is a sensible routine, or sooner if you notice visible sediment, discolouration, or after seasonal monsoon dust and water supply fluctuations.',
+  },
+  {
+    id: 'faq-tank-types',
+    question: 'Do you clean overhead and underground tanks?',
+    answer:
+      'Yes. We clean both rooftop overhead tanks (plastic, polymer, and concrete) as well as underground concrete sumps and basement water storage tanks using equipment suited to each tank design.',
+  },
+  {
+    id: 'faq-duration',
+    question: 'How long does tank cleaning take?',
+    answer:
+      'A standard residential overhead tank typically takes around 60 to 90 minutes. Larger underground sumps, apartment society tank banks, and commercial storage tanks depend on tank capacity, access, and the amount of accumulated sediment.',
+  },
+  {
+    id: 'faq-res-comm',
+    question: 'Do you provide residential and commercial services?',
+    answer:
+      'Yes. AquaCare serves independent houses, apartment complexes, residential societies, offices, shops, and commercial properties across Lucknow, with scheduling arranged to reduce interruption to daily water use.',
+  },
+  {
+    id: 'faq-booking',
+    question: 'How can I book an appointment?',
+    answer:
+      'You can enquire directly on WhatsApp using the WhatsApp button on this page, call our Lucknow enquiry number between 8:00 AM and 8:00 PM, or fill in the enquiry form below to organize your tank details before messaging us.',
+  },
+];

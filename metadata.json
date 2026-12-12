@@ -1,0 +1,6 @@
+{
+  "name": "AquaCare Tank Cleaning",
+  "description": "Professional residential and commercial water tank cleaning services in Lucknow. Explore tank cleaning solutions and request a service enquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
