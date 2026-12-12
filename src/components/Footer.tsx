@@ -19,10 +19,12 @@ export function Footer({onSelectService}: FooterProps) {
           <div className="space-y-4">
             <a
               href="#home"
-              className="inline-flex items-center gap-2 text-lg font-bold text-white whitespace-nowrap"
+              className="inline-flex items-center gap-2.5 text-lg font-bold tracking-tight text-white whitespace-nowrap"
             >
-              <LogoMark className="w-6 h-6 shrink-0" />
-              <span>{SITE_CONFIG.businessName}</span>
+              <LogoMark variant="dark" className="w-8 h-8 shrink-0" />
+              <span>
+                Aqua<span className="text-[#16A6B6]">Care</span> Tank Cleaning
+              </span>
             </a>
             <p className="text-sm leading-relaxed text-slate-300">
               {SITE_CONFIG.tagline} Residential and commercial water tank

@@ -43,10 +43,12 @@ export function Header({onBookClick}: HeaderProps) {
         {/* Zone 1: Brand Wordmark */}
         <a
           href="#home"
-          className="inline-flex items-center gap-2 text-lg font-bold tracking-tight text-[#12304A] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16A6B6] rounded"
+          className="inline-flex items-center gap-2.5 text-xl font-bold tracking-tight text-[#12304A] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16A6B6] rounded-md"
         >
-          <LogoMark className="w-6 h-6 shrink-0" />
-          <span>{SITE_CONFIG.brandShort}</span>
+          <LogoMark variant="light" className="w-8 h-8 shrink-0" />
+          <span>
+            Aqua<span className="text-[#16A6B6]">Care</span>
+          </span>
         </a>
 
         {/* Zone 2: Desktop Navigation Links */}

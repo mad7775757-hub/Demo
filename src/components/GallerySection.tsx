@@ -43,7 +43,7 @@ function EquipmentPlateVisual() {
           Standard Field Equipment Kit
         </span>
         <span className="text-xs text-[#16A6B6] font-medium">
-          Illustrative Overview
+          Field Kit Overview
         </span>
       </div>
 
@@ -110,9 +110,9 @@ export function GallerySection() {
               See the Cleaning Process
             </h2>
             <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#263746]">
-              Illustrative demo imagery demonstrating overhead and underground
-              tank cleaning stages, equipment preparation, and interior surface
-              comparison.
+              A visual walkthrough of rooftop rinsing, sump dewatering, field
+              equipment preparation, and interior tank cleaning stages (for
+              process illustration).
             </p>
           </div>
 
@@ -186,7 +186,7 @@ export function GallerySection() {
                         ·
                       </span>
                       <span className="text-[#263746]/70">
-                        Illustrative Demo Imagery
+                        Process Preview
                       </span>
                     </div>
                     <h3 className="text-base font-bold text-[#12304A] mb-1.5">
@@ -226,7 +226,7 @@ export function GallerySection() {
             <div className="flex items-center justify-between gap-4 px-5 py-4 border-b border-slate-200">
               <div>
                 <p className="text-xs font-medium text-[#16A6B6]">
-                  {lightboxItem.category} · Illustrative Demo Imagery
+                  {lightboxItem.category} · Process Preview
                 </p>
                 <h3
                   id="lightbox-title"

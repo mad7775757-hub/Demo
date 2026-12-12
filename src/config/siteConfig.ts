@@ -64,6 +64,11 @@ export const HERO_IMAGE = {
   alt: 'Water tank cleaning technicians in navy uniforms cleaning a large residential rooftop water storage tank using scrubbing and wet vacuum equipment',
 };
 
+export const WHY_CHOOSE_IMAGE = {
+  src: '/src/assets/images/why_choose_field_care_1797100905786.jpg',
+  alt: 'Technician in navy uniform, face mask, yellow gloves, and shoe covers standing on a step stool to scrub an upright white rooftop water tank alongside a wet-dry vacuum and hose',
+};
+
 export const SERVICES: ServiceItem[] = [
   {
     id: 'overhead-tank-cleaning',
@@ -204,42 +209,42 @@ export const PROCESS_STEPS: ProcessStep[] = [
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
     id: 'gallery-overhead',
-    title: 'Overhead tank cleaning',
+    title: 'Rooftop tank wall rinsing',
     category: 'Tank Cleaning',
     caption:
-      'Illustrative demo view: rinsing interior walls of a residential rooftop overhead water tank.',
+      'High-pressure spray rinsing along the interior walls and rim of a residential rooftop water tank.',
     image: '/src/assets/images/service_overhead_tank_1797095620507.jpg',
     imageAlt:
-      'Illustrative photo of overhead rooftop water tank interior being rinsed with a spray wand',
+      'Overhead rooftop water tank interior being rinsed with a high-pressure spray wand',
   },
   {
     id: 'gallery-underground',
-    title: 'Underground tank cleaning',
+    title: 'Sump dewatering & setup',
     category: 'Tank Cleaning',
     caption:
-      'Illustrative demo view: dewatering setup and lighting at an underground concrete sump tank.',
-    image: '/src/assets/images/service_underground_tank_1797095622491.jpg',
+      'Submersible pump, hose layout, and portable work lighting positioned at an open concrete sump hatch.',
+    image: '/src/assets/images/gallery_sump_dewatering_regraded_1797100668467.jpg',
     imageAlt:
-      'Illustrative photo of an underground concrete water sump tank prepared with a submersible pump and work light',
+      'Underground concrete water sump tank prepared with a submersible pump and portable work light',
   },
   {
     id: 'gallery-inspection',
     title: 'Technician inspecting a water tank',
     category: 'Tank Cleaning',
     caption:
-      'Illustrative demo view: technician checking tank interior condition and fittings during cleaning.',
+      'Close inspection of the tank interior, rim, and fittings while scrubbing accumulated residue.',
     image: '/src/assets/images/hero_technician_tank_1797095621515.jpg',
     imageAlt:
-      'Illustrative photo of a technician inspecting and cleaning a residential water tank on a rooftop',
+      'Technician inspecting and cleaning a residential water tank on a rooftop',
   },
   {
     id: 'gallery-equipment',
     title: 'Cleaning equipment',
     category: 'Equipment',
     caption:
-      'Illustrative equipment overview: standard tools prepared for dewatering, surface scrubbing, and rinsing.',
+      'Core field kit prepared on-site for controlled draining, surface scrubbing, and clean-water rinsing.',
     imageAlt:
-      'Illustrative diagram of water tank cleaning equipment including submersible pump, high-pressure washer, wet vacuum, and soft brushes',
+      'Overview of water tank cleaning equipment including submersible pump, high-pressure washer, wet vacuum, and soft brushes',
     isEquipmentPlate: true,
   },
   {
@@ -247,10 +252,10 @@ export const GALLERY_ITEMS: GalleryItem[] = [
     title: 'Before and after cleaning comparison',
     category: 'Comparison',
     caption:
-      'Illustrative demo comparison: left shows settled silt deposits prior to cleaning; right shows cleaned concrete surfaces after rinsing.',
+      'Side-by-side surface comparison showing settled floor silt prior to washing versus freshly rinsed concrete.',
     image: '/src/assets/images/gallery_before_after_tank_1797095623705.jpg',
     imageAlt:
-      'Illustrative split comparison showing a concrete water tank interior before cleaning with sediment on the left and clean rinsed walls on the right',
+      'Split comparison showing a concrete water tank interior before cleaning with sediment on the left and clean rinsed walls on the right',
     isComparison: true,
   },
 ];

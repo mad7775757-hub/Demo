@@ -1,4 +1,4 @@
-import {HERO_IMAGE, WHY_CHOOSE_POINTS} from '../config/siteConfig';
+import {WHY_CHOOSE_IMAGE, WHY_CHOOSE_POINTS} from '../config/siteConfig';
 import {ResilientImage} from './ResilientImage';
 
 interface WhyChooseSectionProps {
@@ -57,15 +57,15 @@ export function WhyChooseSection({onQuoteClick}: WhyChooseSectionProps) {
           <div className="lg:col-span-6 flex flex-col">
             <div className="flex-1 min-h-[300px] sm:min-h-[380px] rounded-xl overflow-hidden border border-slate-200 bg-[#F6F9FB]">
               <ResilientImage
-                src={HERO_IMAGE.src}
-                alt="AquaCare technicians cleaning an overhead water storage tank with protective gloves, scrubbing brush, and wet vacuum equipment"
+                src={WHY_CHOOSE_IMAGE.src}
+                alt={WHY_CHOOSE_IMAGE.alt}
                 fallbackTitle="Careful Water Tank Cleaning"
                 className="w-full h-full object-cover object-center"
               />
             </div>
             <p className="mt-2.5 text-xs text-[#263746]/70">
-              Illustrative demonstration photograph showing protective gloves,
-              apron, and non-abrasive tank scrubbing tools.
+              Field process view: protective gloves, shoe covers, long-reach
+              brush, and wet-dry vacuum prepared for careful tank cleaning.
             </p>
           </div>
         </div>
