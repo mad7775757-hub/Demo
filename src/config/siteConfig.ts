@@ -60,7 +60,7 @@ export function buildWhatsappUrl(customMessage?: string): string {
 }
 
 export const HERO_IMAGE = {
-  src: '/src/assets/images/hero_team_tank_enhanced_1797097974253.jpg',
+  src: '/src/assets/images/hero_team_tank_regraded_1797099020209.jpg',
   alt: 'Water tank cleaning technicians in navy uniforms cleaning a large residential rooftop water storage tank using scrubbing and wet vacuum equipment',
 };
 
