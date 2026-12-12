@@ -37,8 +37,8 @@ function EquipmentPlateVisual() {
   ];
 
   return (
-    <div className="w-full h-full bg-[#F6F9FB] p-5 flex flex-col justify-between">
-      <div className="flex items-center justify-between border-b border-slate-200 pb-3">
+    <div className="w-full h-full bg-[#F6F9FB] p-4 sm:p-5 flex flex-col justify-between gap-3">
+      <div className="flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 pb-2.5">
         <span className="text-xs font-semibold text-[#12304A]">
           Standard Field Equipment Kit
         </span>
@@ -47,11 +47,11 @@ function EquipmentPlateVisual() {
         </span>
       </div>
 
-      <div className="grid grid-cols-2 gap-3 my-auto py-3">
+      <div className="grid grid-cols-2 gap-2.5 sm:gap-3 my-auto">
         {tools.map((tool) => (
           <div
             key={tool.code}
-            className="bg-white border border-slate-200 rounded-lg p-3"
+            className="bg-white border border-slate-200 rounded-lg p-2.5 sm:p-3"
           >
             <span className="text-[11px] font-semibold text-[#16A6B6] tabular-nums">
               {tool.code}
@@ -66,7 +66,7 @@ function EquipmentPlateVisual() {
         ))}
       </div>
 
-      <div className="border-t border-slate-200 pt-2.5 flex items-center justify-between text-[11px] text-[#263746]/75">
+      <div className="border-t border-slate-200 pt-2.5 flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[11px] text-[#263746]/75">
         <span>Prepared prior to tank entry</span>
         <span>Gloves &amp; boots PPE included</span>
       </div>
@@ -160,10 +160,12 @@ export function GallerySection() {
                 className="group text-left flex flex-col flex-1 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#16A6B6]"
               >
                 <div
-                  className={`w-full overflow-hidden border-b border-slate-200 bg-[#F6F9FB] ${
-                    item.isComparison && selectedCategory === 'All'
-                      ? 'aspect-[16/9] sm:aspect-[2/1]'
-                      : 'aspect-[4/3]'
+                  className={`w-full border-b border-slate-200 bg-[#F6F9FB] ${
+                    item.isEquipmentPlate
+                      ? 'flex-1 flex flex-col'
+                      : item.isComparison && selectedCategory === 'All'
+                        ? 'overflow-hidden aspect-[16/9] sm:aspect-[2/1]'
+                        : 'overflow-hidden aspect-[4/3]'
                   }`}
                 >
                   {item.isEquipmentPlate ? (
@@ -245,7 +247,13 @@ export function GallerySection() {
               </button>
             </div>
 
-            <div className="aspect-[16/10] w-full bg-[#F6F9FB] border-b border-slate-200">
+            <div
+              className={`w-full bg-[#F6F9FB] border-b border-slate-200 ${
+                lightboxItem.isEquipmentPlate
+                  ? 'max-h-[70vh] overflow-y-auto'
+                  : 'aspect-[16/10]'
+              }`}
+            >
               {lightboxItem.isEquipmentPlate ? (
                 <EquipmentPlateVisual />
               ) : (
