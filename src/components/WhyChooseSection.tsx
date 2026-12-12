@@ -58,9 +58,9 @@ export function WhyChooseSection({onQuoteClick}: WhyChooseSectionProps) {
             <div className="flex-1 min-h-[300px] sm:min-h-[380px] rounded-xl overflow-hidden border border-slate-200 bg-[#F6F9FB]">
               <ResilientImage
                 src={HERO_IMAGE.src}
-                alt="Technician carefully brushing and cleaning the interior rim of a residential water storage tank"
+                alt="AquaCare technicians cleaning an overhead water storage tank with protective gloves, scrubbing brush, and wet vacuum equipment"
                 fallbackTitle="Careful Water Tank Cleaning"
-                className="w-full h-full object-cover object-right"
+                className="w-full h-full object-cover object-center"
               />
             </div>
             <p className="mt-2.5 text-xs text-[#263746]/70">

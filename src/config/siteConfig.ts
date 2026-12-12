@@ -60,8 +60,8 @@ export function buildWhatsappUrl(customMessage?: string): string {
 }
 
 export const HERO_IMAGE = {
-  src: '/src/assets/images/hero_technician_tank_1797095621515.jpg',
-  alt: 'Water tank technician cleaning a residential overhead water storage tank on a rooftop in Lucknow',
+  src: '/src/assets/images/hero_team_tank_enhanced_1797097974253.jpg',
+  alt: 'Water tank cleaning technicians in navy uniforms cleaning a large residential rooftop water storage tank using scrubbing and wet vacuum equipment',
 };
 
 export const SERVICES: ServiceItem[] = [
