@@ -71,9 +71,9 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Overhead Tank Cleaning',
     description:
       'Cleaning and removal of accumulated dirt and deposits from overhead water tanks.',
-    image: '/src/assets/images/service_overhead_tank_1797095620507.jpg',
+    image: '/src/assets/images/service_overhead_enhanced_1797098397774.jpg',
     imageAlt:
-      'Technician rinsing the interior of an open rooftop overhead plastic water tank with a spray wand',
+      'Technician wearing blue uniform, cap, face mask, and yellow gloves spraying the interior wall of an open overhead water storage tank',
     tankTypes: [
       'Rooftop plastic / polymer tanks (500 L to 5,000 L+)',
       'Loft and terrace-mounted water tanks',
@@ -92,9 +92,9 @@ export const SERVICES: ServiceItem[] = [
     shortTitle: 'Underground Tank Cleaning',
     description:
       'Thorough cleaning of underground water storage tanks.',
-    image: '/src/assets/images/service_underground_tank_1797095622491.jpg',
+    image: '/src/assets/images/service_underground_enhanced_1797098806195.jpg',
     imageAlt:
-      'Underground concrete sump water tank with open access hatch, dewatering pump, and work lighting',
+      'Technician in navy uniform, gloves, face mask, and blue shoe covers pressure-cleaning an open underground water sump tank with pump and wet vacuum equipment',
     tankTypes: [
       'Residential courtyard concrete sumps',
       'Basement water storage reservoirs',
