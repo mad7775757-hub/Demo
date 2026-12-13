@@ -87,7 +87,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
 
     if (!/^(?:\+?91|0)?[6-9]\d{9}$/.test(cleanedPhone)) {
       nextErrors.phone =
-        'Please enter a valid 10-digit Indian phone number (e.g. 084168 91111 or 98765 43210).';
+        'Please enter a valid 10-digit Indian phone number (e.g. 083549 29941 or 98765 43210).';
     }
 
     if (!form.serviceRequired) {
@@ -332,7 +332,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                       onChange={(e) =>
                         handleFieldChange('phone', e.target.value)
                       }
-                      placeholder="084168 91111"
+                      placeholder="083549 29941"
                       aria-invalid={Boolean(errors.phone)}
                       aria-describedby={
                         errors.phone ? 'enquiry-phone-error' : undefined
@@ -492,7 +492,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                     onChange={(e) =>
                       handleFieldChange('message', e.target.value)
                     }
-                    placeholder="Share tank capacity (e.g. 1,000 L), locality in Varanasi (e.g. Teliyabag, Nadesar), or access details..."
+                    placeholder="Share tank capacity (e.g. 1,000 L), locality in Jaunpur (e.g. Jagannath Patti, Pilli Kothi), or access details..."
                     className="w-full px-3.5 py-2.5 text-sm text-[#12304A] bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#16A6B6]"
                   />
                 </div>
@@ -580,7 +580,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
           </div>
         </div>
 
-        {/* Map of New Khalsa Traders */}
+        {/* Map of यथार्थ टैंक सफाई */}
         <LocationMap />
       </div>
     </section>

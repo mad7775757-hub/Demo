@@ -44,7 +44,7 @@ function isQuotaError(err: unknown): boolean {
   );
 }
 
-interface NewKhalsaPlaceMarkerProps {
+interface BusinessPlaceMarkerProps {
   searchQuery: string;
   fallbackAddressQuery: string;
   directionsFallbackUrl: string;
@@ -52,13 +52,13 @@ interface NewKhalsaPlaceMarkerProps {
   onLookupError: (message: string | null) => void;
 }
 
-function NewKhalsaPlaceMarker({
+function BusinessPlaceMarker({
   searchQuery,
   fallbackAddressQuery,
   directionsFallbackUrl,
   onResolved,
   onLookupError,
-}: NewKhalsaPlaceMarkerProps) {
+}: BusinessPlaceMarkerProps) {
   const map = useMap();
   const placesLibrary = useMapsLibrary('places');
   const [markerRef, marker] = useAdvancedMarkerRef();
@@ -297,7 +297,7 @@ export function LocationMap() {
               internalUsageAttributionIds={['gmp_mcp_codeassist_v1_aistudio']}
               style={{width: '100%', height: '100%'}}
             >
-              <NewKhalsaPlaceMarker
+              <BusinessPlaceMarker
                 searchQuery={SITE_CONFIG.mapQuery}
                 fallbackAddressQuery={SITE_CONFIG.fallbackAddressQuery}
                 directionsFallbackUrl={directionsFallbackUrl}

@@ -34,28 +34,28 @@ export interface FaqItem {
 }
 
 /**
- * Centralized business contact configuration for New Khalsa Traders.
+ * Centralized business contact configuration for यथार्थ टैंक सफाई.
  */
 export const SITE_CONFIG = {
-  businessName: 'New Khalsa Traders',
-  brandShort: 'Khalsa Traders',
+  businessName: 'यथार्थ टैंक सफाई',
+  brandShort: 'यथार्थ टैंक सफाई',
   tagline: 'Clean Water Starts With a Clean Tank.',
   location:
-    'S-17/135, Nadesar Rd, Andhrapull, Teliyabag, Varanasi, Uttar Pradesh 221002',
-  shortLocation: 'Teliyabag, Nadesar Rd, Varanasi',
-  city: 'Varanasi',
-  phoneDisplay: '084168 91111',
-  phoneHref: 'tel:+918416891111',
-  whatsappDigits: '918416891111',
+    'Front of Rajkiya Ambedkar Chatravas, Pilli Kothi Tiraha, Yatharth Colony, Jagannath Patti, Jaunpur, Uttar Pradesh 222001',
+  shortLocation: 'Pilli Kothi Tiraha, Jagannath Patti, Jaunpur',
+  city: 'Jaunpur',
+  phoneDisplay: '083549 29941',
+  phoneHref: 'tel:+918354929941',
+  whatsappDigits: '918354929941',
   workingHours: 'Open 24 hours',
   workingHoursDetail: 'Monday – Sunday, Open 24 hours',
   defaultWhatsappMessage:
-    'Hello New Khalsa Traders, I would like to enquire about your water tank cleaning services.',
-  mapTitle: 'Map of New Khalsa Traders',
+    'Hello यथार्थ टैंक सफाई, I would like to enquire about your water tank cleaning services.',
+  mapTitle: 'Map of यथार्थ टैंक सफाई',
   mapQuery:
-    'New Khalsa Traders, S-17/135, Nadesar Rd, Andhrapull, Teliyabag, Varanasi, Uttar Pradesh 221002',
+    'यथार्थ टैंक सफाई, Front of Rajkiya Ambedkar Chatravas, Pilli Kothi Tiraha, Yatharth Colony, Jagannath Patti, Jaunpur, Uttar Pradesh 222001',
   fallbackAddressQuery:
-    'S-17/135, Nadesar Rd, Andhrapull, Teliyabag, Varanasi, Uttar Pradesh 221002',
+    'Pilli Kothi Tiraha, Yatharth Colony, Jagannath Patti, Jaunpur, Uttar Pradesh 222001',
 } as const;
 
 export function buildWhatsappUrl(customMessage?: string): string {
@@ -177,7 +177,7 @@ export const WHY_CHOOSE_POINTS = [
     number: '03',
     title: 'Open 24 hours for flexible scheduling',
     description:
-      'Appointments are available 24 hours a day, seven days a week across Varanasi, helping you plan around household or commercial water usage.',
+      'Appointments are available 24 hours a day, seven days a week across Jaunpur, helping you plan around household or commercial water usage.',
   },
   {
     number: '04',
@@ -287,12 +287,12 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-res-comm',
     question: 'Do you provide residential and commercial services?',
     answer:
-      'Yes. New Khalsa Traders serves independent houses, apartment complexes, residential societies, offices, shops, and commercial properties across Varanasi, with scheduling arranged to reduce interruption to daily water use.',
+      'Yes. यथार्थ टैंक सफाई serves independent houses, apartment complexes, residential societies, offices, shops, and commercial properties across Jaunpur, with scheduling arranged to reduce interruption to daily water use.',
   },
   {
     id: 'faq-booking',
     question: 'How can I book an appointment?',
     answer:
-      'You can enquire directly on WhatsApp using the WhatsApp button on this page, call us anytime at 084168 91111 (Open 24 hours), or fill in the enquiry form below to organize your tank details before messaging us.',
+      'You can enquire directly on WhatsApp using the WhatsApp button on this page, call us anytime at 083549 29941 (Open 24 hours), or fill in the enquiry form below to organize your tank details before messaging us.',
   },
 ];

@@ -17,7 +17,7 @@ const TRUST_INDICATORS = [
   },
   {
     title: 'Open 24 Hours',
-    detail: 'Available Monday to Sunday, Open 24 hours across Varanasi.',
+    detail: 'Available Monday to Sunday, Open 24 hours across Jaunpur.',
   },
 ];
 

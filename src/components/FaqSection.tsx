@@ -24,7 +24,7 @@ export function FaqSection() {
           </h2>
           <p className="mt-3 text-base leading-relaxed text-[#263746]">
             Straightforward answers about cleaning intervals, tank types,
-            duration, and booking in Varanasi.
+            duration, and booking in Jaunpur.
           </p>
         </div>
 

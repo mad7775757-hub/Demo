@@ -45,7 +45,7 @@ export function ServicesSection({
           <p className="mt-3 text-base leading-relaxed text-[#263746]">
             Practical cleaning services tailored to residential overhead tanks,
             underground sumps, apartment societies, and commercial properties in
-            Varanasi.
+            Jaunpur.
           </p>
         </div>
 
