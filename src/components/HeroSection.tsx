@@ -1,4 +1,4 @@
-import {Phone} from 'lucide-react';
+import {Phone, Star} from 'lucide-react';
 import {HERO_IMAGE, SITE_CONFIG} from '../config/siteConfig';
 
 interface HeroSectionProps {
@@ -16,8 +16,8 @@ const TRUST_INDICATORS = [
     detail: 'Structured inspection, preparation, surface cleaning, and final check.',
   },
   {
-    title: 'Open 24 Hours',
-    detail: 'Available Monday to Sunday, Open 24 hours across Jaunpur.',
+    title: 'Convenient Scheduling',
+    detail: 'Serving Lucknow properties (Open · Closes 5:30 AM Mon).',
   },
 ];
 
@@ -36,11 +36,20 @@ export function HeroSection({
               <span aria-hidden="true" className="text-slate-300">
                 ·
               </span>
-              <span>{SITE_CONFIG.city}, Uttar Pradesh</span>
+              <span>Located in {SITE_CONFIG.city}</span>
               <span aria-hidden="true" className="text-slate-300">
                 ·
               </span>
-              <span>{SITE_CONFIG.workingHours}</span>
+              <span className="inline-flex items-center gap-1 text-[#12304A] font-semibold">
+                <span>{SITE_CONFIG.ratingValue}</span>
+                <Star
+                  className="w-3.5 h-3.5 fill-[#16A6B6] text-[#16A6B6]"
+                  aria-hidden="true"
+                />
+                <span className="text-[#263746]/80 font-medium">
+                  ({SITE_CONFIG.reviewCount} reviews)
+                </span>
+              </span>
             </div>
 
             <h1 className="text-[clamp(2.125rem,3.8vw,3.35rem)] font-bold leading-[1.12] tracking-tight text-[#12304A] [text-wrap:balance] mb-5">

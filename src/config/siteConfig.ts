@@ -34,28 +34,27 @@ export interface FaqItem {
 }
 
 /**
- * Centralized business contact configuration for यथार्थ टैंक सफाई.
+ * Centralized business contact configuration for AS Water Tank Cleaning.
  */
 export const SITE_CONFIG = {
-  businessName: 'यथार्थ टैंक सफाई',
-  brandShort: 'यथार्थ टैंक सफाई',
+  businessName: 'AS Water Tank Cleaning',
+  brandShort: 'AS Water Tank Cleaning',
   tagline: 'Clean Water Starts With a Clean Tank.',
-  location:
-    'Front of Rajkiya Ambedkar Chatravas, Pilli Kothi Tiraha, Yatharth Colony, Jagannath Patti, Jaunpur, Uttar Pradesh 222001',
-  shortLocation: 'Pilli Kothi Tiraha, Jagannath Patti, Jaunpur',
-  city: 'Jaunpur',
-  phoneDisplay: '083549 29941',
-  phoneHref: 'tel:+918354929941',
-  whatsappDigits: '918354929941',
-  workingHours: 'Open 24 hours',
-  workingHoursDetail: 'Monday – Sunday, Open 24 hours',
+  location: 'Lucknow, Uttar Pradesh, India',
+  shortLocation: 'Lucknow, Uttar Pradesh',
+  city: 'Lucknow',
+  phoneDisplay: '073073 33836',
+  phoneHref: 'tel:+917307333836',
+  whatsappDigits: '917307333836',
+  ratingValue: '5.0',
+  reviewCount: 22,
+  workingHours: 'Open · Closes 5:30 AM Mon',
+  workingHoursDetail: 'Open · Closes 5:30 AM Mon',
   defaultWhatsappMessage:
-    'Hello यथार्थ टैंक सफाई, I would like to enquire about your water tank cleaning services.',
-  mapTitle: 'Map of यथार्थ टैंक सफाई',
-  mapQuery:
-    'यथार्थ टैंक सफाई, Front of Rajkiya Ambedkar Chatravas, Pilli Kothi Tiraha, Yatharth Colony, Jagannath Patti, Jaunpur, Uttar Pradesh 222001',
-  fallbackAddressQuery:
-    'Pilli Kothi Tiraha, Yatharth Colony, Jagannath Patti, Jaunpur, Uttar Pradesh 222001',
+    'Hello AS Water Tank Cleaning, I would like to enquire about your water tank cleaning services.',
+  mapTitle: 'Map of AS Water Tank Cleaning',
+  mapQuery: 'AS Water Tank Cleaning, Lucknow, Uttar Pradesh',
+  fallbackAddressQuery: 'Lucknow, Uttar Pradesh',
 } as const;
 
 export function buildWhatsappUrl(customMessage?: string): string {
@@ -175,9 +174,9 @@ export const WHY_CHOOSE_POINTS = [
   },
   {
     number: '03',
-    title: 'Open 24 hours for flexible scheduling',
+    title: 'Convenient appointment scheduling',
     description:
-      'Appointments are available 24 hours a day, seven days a week across Jaunpur, helping you plan around household or commercial water usage.',
+      'Appointments are arranged across Lucknow around your household or commercial water usage (Open · Closes 5:30 AM Mon).',
   },
   {
     number: '04',
@@ -287,12 +286,12 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-res-comm',
     question: 'Do you provide residential and commercial services?',
     answer:
-      'Yes. यथार्थ टैंक सफाई serves independent houses, apartment complexes, residential societies, offices, shops, and commercial properties across Jaunpur, with scheduling arranged to reduce interruption to daily water use.',
+      'Yes. AS Water Tank Cleaning serves independent houses, apartment complexes, residential societies, offices, shops, and commercial properties across Lucknow, with scheduling arranged to reduce interruption to daily water use.',
   },
   {
     id: 'faq-booking',
     question: 'How can I book an appointment?',
     answer:
-      'You can enquire directly on WhatsApp using the WhatsApp button on this page, call us anytime at 083549 29941 (Open 24 hours), or fill in the enquiry form below to organize your tank details before messaging us.',
+      'You can enquire directly on WhatsApp using the WhatsApp button on this page, call us at 073073 33836 (Open · Closes 5:30 AM Mon), or fill in the enquiry form below to organize your tank details before messaging us.',
   },
 ];

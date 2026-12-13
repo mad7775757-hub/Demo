@@ -43,12 +43,12 @@ export function Header({onBookClick}: HeaderProps) {
         {/* Zone 1: Brand Wordmark */}
         <a
           href="#home"
-          aria-label="यथार्थ टैंक सफाई home"
-          className="inline-flex items-center gap-2.5 text-lg sm:text-xl font-bold tracking-tight text-[#12304A] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16A6B6] rounded-md"
+          aria-label="AS Water Tank Cleaning home"
+          className="inline-flex items-center gap-2.5 text-base sm:text-xl font-bold tracking-tight text-[#12304A] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16A6B6] rounded-md"
         >
           <LogoMark variant="light" className="w-8 h-8 shrink-0" />
           <span>
-            यथार्थ <span className="text-[#16A6B6]">टैंक सफाई</span>
+            AS <span className="text-[#16A6B6]">Water Tank Cleaning</span>
           </span>
         </a>
 

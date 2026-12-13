@@ -23,7 +23,7 @@ export function Footer({onSelectService}: FooterProps) {
             >
               <LogoMark variant="dark" className="w-8 h-8 shrink-0" />
               <span>
-                यथार्थ <span className="text-[#16A6B6]">टैंक सफाई</span>
+                AS <span className="text-[#16A6B6]">Water Tank Cleaning</span>
               </span>
             </a>
             <p className="text-sm leading-relaxed text-slate-300">

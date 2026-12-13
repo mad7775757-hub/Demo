@@ -6,6 +6,7 @@ import {
   MapPin,
   MessageCircle,
   Phone,
+  Star,
 } from 'lucide-react';
 import {
   buildWhatsappUrl,
@@ -87,7 +88,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
 
     if (!/^(?:\+?91|0)?[6-9]\d{9}$/.test(cleanedPhone)) {
       nextErrors.phone =
-        'Please enter a valid 10-digit Indian phone number (e.g. 083549 29941 or 98765 43210).';
+        'Please enter a valid 10-digit Indian phone number (e.g. 073073 33836 or 98765 43210).';
     }
 
     if (!form.serviceRequired) {
@@ -182,9 +183,17 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                 <h3 className="text-lg font-bold text-[#12304A] mb-1">
                   {SITE_CONFIG.businessName}
                 </h3>
-                <p className="text-xs text-[#263746]/80">
-                  Direct phone, WhatsApp, and location details for{' '}
-                  {SITE_CONFIG.city}.
+                <p className="text-xs text-[#263746]/80 flex items-center gap-1.5">
+                  <span className="inline-flex items-center gap-1 font-semibold text-[#12304A]">
+                    <span>{SITE_CONFIG.ratingValue}</span>
+                    <Star
+                      className="w-3.5 h-3.5 fill-[#16A6B6] text-[#16A6B6]"
+                      aria-hidden="true"
+                    />
+                  </span>
+                  <span>({SITE_CONFIG.reviewCount} reviews)</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Located in {SITE_CONFIG.city}</span>
                 </p>
               </div>
 
@@ -332,7 +341,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                       onChange={(e) =>
                         handleFieldChange('phone', e.target.value)
                       }
-                      placeholder="083549 29941"
+                      placeholder="073073 33836"
                       aria-invalid={Boolean(errors.phone)}
                       aria-describedby={
                         errors.phone ? 'enquiry-phone-error' : undefined
@@ -492,7 +501,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                     onChange={(e) =>
                       handleFieldChange('message', e.target.value)
                     }
-                    placeholder="Share tank capacity (e.g. 1,000 L), locality in Jaunpur (e.g. Jagannath Patti, Pilli Kothi), or access details..."
+                    placeholder="Share tank capacity (e.g. 1,000 L), locality in Lucknow, or access details..."
                     className="w-full px-3.5 py-2.5 text-sm text-[#12304A] bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#16A6B6]"
                   />
                 </div>
@@ -580,7 +589,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
           </div>
         </div>
 
-        {/* Map of यथार्थ टैंक सफाई */}
+        {/* Map of AS Water Tank Cleaning */}
         <LocationMap />
       </div>
     </section>
