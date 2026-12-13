@@ -23,7 +23,7 @@ export function Footer({onSelectService}: FooterProps) {
             >
               <LogoMark variant="dark" className="w-8 h-8 shrink-0" />
               <span>
-                Aqua<span className="text-[#16A6B6]">Care</span> Tank Cleaning
+                New Khalsa <span className="text-[#16A6B6]">Traders</span>
               </span>
             </a>
             <p className="text-sm leading-relaxed text-slate-300">
@@ -45,7 +45,7 @@ export function Footer({onSelectService}: FooterProps) {
                 className="inline-flex items-center gap-2 min-h-[40px] px-4 py-2 text-xs font-semibold text-white bg-[#16A6B6] hover:bg-[#128F9D] rounded-lg transition-colors whitespace-nowrap"
               >
                 <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-                <span>WhatsApp Enquiry</span>
+                <span>WhatsApp</span>
               </a>
             </div>
           </div>
@@ -91,6 +91,11 @@ export function Footer({onSelectService}: FooterProps) {
                   Contact
                 </a>
               </li>
+              <li>
+                <a href="#map" className="text-slate-300 hover:text-white transition-colors">
+                  Location Map
+                </a>
+              </li>
             </ul>
           </div>
 
@@ -120,7 +125,7 @@ export function Footer({onSelectService}: FooterProps) {
             <ul className="space-y-2.5 text-sm text-slate-300">
               <li>
                 <span className="block text-xs text-slate-400">
-                  Phone (Demo)
+                  Phone Number
                 </span>
                 <a
                   href={SITE_CONFIG.phoneHref}
@@ -130,19 +135,10 @@ export function Footer({onSelectService}: FooterProps) {
                 </a>
               </li>
               <li>
-                <span className="block text-xs text-slate-400">
-                  Email (Demo)
+                <span className="block text-xs text-slate-400">Address</span>
+                <span className="leading-relaxed block">
+                  {SITE_CONFIG.location}
                 </span>
-                <a
-                  href={SITE_CONFIG.emailHref}
-                  className="text-white hover:text-[#16A6B6] transition-colors break-all"
-                >
-                  {SITE_CONFIG.email}
-                </a>
-              </li>
-              <li>
-                <span className="block text-xs text-slate-400">Location</span>
-                <span>{SITE_CONFIG.location}</span>
               </li>
               <li>
                 <span className="block text-xs text-slate-400">Hours</span>
@@ -157,9 +153,7 @@ export function Footer({onSelectService}: FooterProps) {
             © {new Date().getFullYear()} {SITE_CONFIG.businessName}. All rights
             reserved.
           </p>
-          <p>
-            Demonstration business website · Demo phone and email listed.
-          </p>
+          <p>Water Tank Cleaning Services · {SITE_CONFIG.city}, Uttar Pradesh</p>
         </div>
       </div>
     </footer>

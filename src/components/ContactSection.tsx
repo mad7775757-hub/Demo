@@ -3,7 +3,6 @@ import {
   AlertCircle,
   Clock,
   Info,
-  Mail,
   MapPin,
   MessageCircle,
   Phone,
@@ -13,6 +12,7 @@ import {
   SERVICES,
   SITE_CONFIG,
 } from '../config/siteConfig';
+import {LocationMap} from './LocationMap';
 
 const TANK_TYPES = [
   'Plastic / Polymer Overhead Tank',
@@ -85,9 +85,9 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
       nextErrors.fullName = 'Please enter your full name (at least 2 characters).';
     }
 
-    if (!/^(?:\+?91)?[6-9]\d{9}$/.test(cleanedPhone)) {
+    if (!/^(?:\+?91|0)?[6-9]\d{9}$/.test(cleanedPhone)) {
       nextErrors.phone =
-        'Please enter a valid 10-digit Indian mobile number (e.g. 98765 43210).';
+        'Please enter a valid 10-digit Indian phone number (e.g. 084168 91111 or 98765 43210).';
     }
 
     if (!form.serviceRequired) {
@@ -180,10 +180,11 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
             <div className="bg-[#F6F9FB] border border-slate-200 rounded-xl p-6 sm:p-7 space-y-6">
               <div>
                 <h3 className="text-lg font-bold text-[#12304A] mb-1">
-                  Direct Enquiry Channels
+                  {SITE_CONFIG.businessName}
                 </h3>
-                <p className="text-xs text-[#263746]/75">
-                  {SITE_CONFIG.isDemoNotice}
+                <p className="text-xs text-[#263746]/80">
+                  Direct phone, WhatsApp, and location details for{' '}
+                  {SITE_CONFIG.city}.
                 </p>
               </div>
 
@@ -195,7 +196,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                   />
                   <div>
                     <p className="text-xs font-medium text-[#263746]/75">
-                      Phone (Demo Number)
+                      Phone Number
                     </p>
                     <a
                       href={SITE_CONFIG.phoneHref}
@@ -207,33 +208,15 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                 </div>
 
                 <div className="flex items-start gap-3.5">
-                  <Mail
-                    className="w-5 h-5 text-[#16A6B6] shrink-0 mt-0.5"
-                    aria-hidden="true"
-                  />
-                  <div>
-                    <p className="text-xs font-medium text-[#263746]/75">
-                      Email (Demo Email)
-                    </p>
-                    <a
-                      href={SITE_CONFIG.emailHref}
-                      className="text-base font-semibold text-[#12304A] hover:text-[#16A6B6] transition-colors break-all"
-                    >
-                      {SITE_CONFIG.email}
-                    </a>
-                  </div>
-                </div>
-
-                <div className="flex items-start gap-3.5">
                   <MapPin
                     className="w-5 h-5 text-[#16A6B6] shrink-0 mt-0.5"
                     aria-hidden="true"
                   />
                   <div>
                     <p className="text-xs font-medium text-[#263746]/75">
-                      Service Area
+                      Address
                     </p>
-                    <p className="text-base font-semibold text-[#12304A]">
+                    <p className="text-sm sm:text-base font-semibold text-[#12304A] leading-snug">
                       {SITE_CONFIG.location}
                     </p>
                   </div>
@@ -246,7 +229,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                   />
                   <div>
                     <p className="text-xs font-medium text-[#263746]/75">
-                      Working Hours
+                      Hours
                     </p>
                     <p className="text-base font-semibold text-[#12304A]">
                       {SITE_CONFIG.workingHours}
@@ -270,17 +253,16 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                   className="w-full inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-3 text-sm font-semibold text-white bg-[#16A6B6] hover:bg-[#128F9D] rounded-lg transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#12304A] focus-visible:ring-offset-2"
                 >
                   <MessageCircle className="w-4 h-4 shrink-0" aria-hidden="true" />
-                  <span>Enquire on WhatsApp</span>
+                  <span>WhatsApp</span>
                 </a>
                 <p className="pt-0.5 text-xs text-[#263746]/80 leading-relaxed">
-                  Call directly or open WhatsApp with a pre-filled enquiry
-                  message to our demo number ({SITE_CONFIG.phoneDisplay}).
+                  Call directly or message us on WhatsApp anytime ({SITE_CONFIG.workingHours}).
                 </p>
               </div>
             </div>
           </div>
 
-          {/* Right Column: Validated Demo Enquiry Form */}
+          {/* Right Column: Validated WhatsApp Enquiry Form */}
           <div className="lg:col-span-7">
             <div className="bg-white border border-slate-200 rounded-xl p-6 sm:p-8">
               <div className="mb-6 pb-4 border-b border-slate-200 flex items-start gap-3">
@@ -290,11 +272,10 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                 />
                 <p className="text-xs sm:text-sm text-[#263746] leading-relaxed">
                   <strong className="font-semibold text-[#12304A]">
-                    Demonstration Form:
+                    WhatsApp Enquiry Preparation:
                   </strong>{' '}
-                  This website does not connect to a backend server or store your
-                  submission. Submitting validates your details and prepares a
-                  WhatsApp enquiry you can send immediately.
+                  Your details are checked right in your browser and prepared as
+                  a ready-to-send WhatsApp message to {SITE_CONFIG.businessName}.
                 </p>
               </div>
 
@@ -351,7 +332,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                       onChange={(e) =>
                         handleFieldChange('phone', e.target.value)
                       }
-                      placeholder="+91 98765 43210"
+                      placeholder="084168 91111"
                       aria-invalid={Boolean(errors.phone)}
                       aria-describedby={
                         errors.phone ? 'enquiry-phone-error' : undefined
@@ -511,7 +492,7 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                     onChange={(e) =>
                       handleFieldChange('message', e.target.value)
                     }
-                    placeholder="Share tank capacity (e.g. 1,000 L), locality in Lucknow, or access details..."
+                    placeholder="Share tank capacity (e.g. 1,000 L), locality in Varanasi (e.g. Teliyabag, Nadesar), or access details..."
                     className="w-full px-3.5 py-2.5 text-sm text-[#12304A] bg-white border border-slate-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-[#16A6B6]"
                   />
                 </div>
@@ -541,12 +522,11 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
                 >
                   <div>
                     <h4 className="text-base font-bold text-[#12304A]">
-                      Demo Enquiry Prepared (Not Sent to a Server)
+                      Enquiry Prepared for WhatsApp
                     </h4>
                     <p className="mt-1 text-sm text-[#263746] leading-relaxed">
-                      Because this is a demonstration website with no backend
-                      database, no booking has been submitted online yet. Use
-                      WhatsApp below to send your validated details directly.
+                      Your details are ready below. Tap the WhatsApp button to
+                      send your enquiry directly to {SITE_CONFIG.businessName}.
                     </p>
                   </div>
 
@@ -599,6 +579,9 @@ export function ContactSection({preselectedService}: ContactSectionProps) {
             </div>
           </div>
         </div>
+
+        {/* Map of New Khalsa Traders */}
+        <LocationMap />
       </div>
     </section>
   );

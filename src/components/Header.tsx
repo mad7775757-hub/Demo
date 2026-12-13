@@ -43,11 +43,12 @@ export function Header({onBookClick}: HeaderProps) {
         {/* Zone 1: Brand Wordmark */}
         <a
           href="#home"
+          aria-label="New Khalsa Traders home"
           className="inline-flex items-center gap-2.5 text-xl font-bold tracking-tight text-[#12304A] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#16A6B6] rounded-md"
         >
           <LogoMark variant="light" className="w-8 h-8 shrink-0" />
           <span>
-            Aqua<span className="text-[#16A6B6]">Care</span>
+            Khalsa <span className="text-[#16A6B6]">Traders</span>
           </span>
         </a>
 

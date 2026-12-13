@@ -16,8 +16,8 @@ const TRUST_INDICATORS = [
     detail: 'Structured inspection, preparation, surface cleaning, and final check.',
   },
   {
-    title: 'Convenient Scheduling',
-    detail: 'Available Monday to Sunday, 8:00 AM – 8:00 PM across Lucknow.',
+    title: 'Open 24 Hours',
+    detail: 'Available Monday to Sunday, Open 24 hours across Varanasi.',
   },
 ];
 
@@ -32,11 +32,15 @@ export function HeroSection({
           {/* Left Column: Core Proposition */}
           <div className="lg:col-span-6 flex flex-col justify-center">
             <div className="flex flex-wrap items-center gap-2 text-xs sm:text-sm font-medium text-[#16A6B6] mb-3">
+              <span>{SITE_CONFIG.businessName}</span>
+              <span aria-hidden="true" className="text-slate-300">
+                ·
+              </span>
               <span>{SITE_CONFIG.city}, Uttar Pradesh</span>
               <span aria-hidden="true" className="text-slate-300">
                 ·
               </span>
-              <span>{SITE_CONFIG.tagline}</span>
+              <span>{SITE_CONFIG.workingHours}</span>
             </div>
 
             <h1 className="text-[clamp(2.125rem,3.8vw,3.35rem)] font-bold leading-[1.12] tracking-tight text-[#12304A] [text-wrap:balance] mb-5">

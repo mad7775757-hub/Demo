@@ -34,24 +34,28 @@ export interface FaqItem {
 }
 
 /**
- * Centralized business contact configuration.
- * Replace demo phone/email values here to update across the entire site.
+ * Centralized business contact configuration for New Khalsa Traders.
  */
 export const SITE_CONFIG = {
-  businessName: 'AquaCare Tank Cleaning',
-  brandShort: 'AquaCare',
+  businessName: 'New Khalsa Traders',
+  brandShort: 'Khalsa Traders',
   tagline: 'Clean Water Starts With a Clean Tank.',
-  location: 'Lucknow, Uttar Pradesh, India',
-  city: 'Lucknow',
-  phoneDisplay: '+91 98765 43210',
-  phoneHref: 'tel:+919876543210',
-  whatsappDigits: '919876543210',
-  email: 'hello@aquacaretank.in',
-  emailHref: 'mailto:hello@aquacaretank.in',
-  workingHours: 'Monday – Sunday, 8:00 AM – 8:00 PM',
+  location:
+    'S-17/135, Nadesar Rd, Andhrapull, Teliyabag, Varanasi, Uttar Pradesh 221002',
+  shortLocation: 'Teliyabag, Nadesar Rd, Varanasi',
+  city: 'Varanasi',
+  phoneDisplay: '084168 91111',
+  phoneHref: 'tel:+918416891111',
+  whatsappDigits: '918416891111',
+  workingHours: 'Open 24 hours',
+  workingHoursDetail: 'Monday – Sunday, Open 24 hours',
   defaultWhatsappMessage:
-    'Hello AquaCare, I would like to enquire about your water tank cleaning services.',
-  isDemoNotice: 'Demo contact details for Lucknow service demonstration.',
+    'Hello New Khalsa Traders, I would like to enquire about your water tank cleaning services.',
+  mapTitle: 'Map of New Khalsa Traders',
+  mapQuery:
+    'New Khalsa Traders, S-17/135, Nadesar Rd, Andhrapull, Teliyabag, Varanasi, Uttar Pradesh 221002',
+  fallbackAddressQuery:
+    'S-17/135, Nadesar Rd, Andhrapull, Teliyabag, Varanasi, Uttar Pradesh 221002',
 } as const;
 
 export function buildWhatsappUrl(customMessage?: string): string {
@@ -171,9 +175,9 @@ export const WHY_CHOOSE_POINTS = [
   },
   {
     number: '03',
-    title: 'Convenient appointment scheduling',
+    title: 'Open 24 hours for flexible scheduling',
     description:
-      'Appointments are available seven days a week between 8:00 AM and 8:00 PM across Lucknow, helping you plan around household or office water usage.',
+      'Appointments are available 24 hours a day, seven days a week across Varanasi, helping you plan around household or commercial water usage.',
   },
   {
     number: '04',
@@ -283,12 +287,12 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-res-comm',
     question: 'Do you provide residential and commercial services?',
     answer:
-      'Yes. AquaCare serves independent houses, apartment complexes, residential societies, offices, shops, and commercial properties across Lucknow, with scheduling arranged to reduce interruption to daily water use.',
+      'Yes. New Khalsa Traders serves independent houses, apartment complexes, residential societies, offices, shops, and commercial properties across Varanasi, with scheduling arranged to reduce interruption to daily water use.',
   },
   {
     id: 'faq-booking',
     question: 'How can I book an appointment?',
     answer:
-      'You can enquire directly on WhatsApp using the WhatsApp button on this page, call our Lucknow enquiry number between 8:00 AM and 8:00 PM, or fill in the enquiry form below to organize your tank details before messaging us.',
+      'You can enquire directly on WhatsApp using the WhatsApp button on this page, call us anytime at 084168 91111 (Open 24 hours), or fill in the enquiry form below to organize your tank details before messaging us.',
   },
 ];
