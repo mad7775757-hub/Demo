@@ -34,27 +34,27 @@ export interface FaqItem {
 }
 
 /**
- * Centralized business contact configuration for AS Water Tank Cleaning.
+ * Centralized business contact configuration for Verma Associates.
  */
 export const SITE_CONFIG = {
-  businessName: 'AS Water Tank Cleaning',
-  brandShort: 'AS Water Tank Cleaning',
-  tagline: 'Clean Water Starts With a Clean Tank.',
-  location: 'Lucknow, Uttar Pradesh, India',
-  shortLocation: 'Lucknow, Uttar Pradesh',
+  businessName: 'Verma Associates',
+  brandShort: 'Verma Associates',
+  tagline: 'Water Tank Clean Service · Clean Water Starts With a Clean Tank.',
+  location: 'F 2270, Block F, Rajajipuram, Lucknow, Uttar Pradesh 226017',
+  shortLocation: 'Block F, Rajajipuram, Lucknow',
   city: 'Lucknow',
-  phoneDisplay: '073073 33836',
-  phoneHref: 'tel:+917307333836',
-  whatsappDigits: '917307333836',
-  ratingValue: '5.0',
-  reviewCount: 22,
-  workingHours: 'Open · Closes 5:30 AM Mon',
-  workingHoursDetail: 'Open · Closes 5:30 AM Mon',
+  phoneDisplay: '098765 76861',
+  phoneHref: 'tel:+919876576861',
+  whatsappDigits: '919876576861',
+  workingHours: 'By Appointment (Call or WhatsApp)',
+  workingHoursDetail: 'Call or WhatsApp for scheduling in Lucknow',
   defaultWhatsappMessage:
-    'Hello AS Water Tank Cleaning, I would like to enquire about your water tank cleaning services.',
-  mapTitle: 'Map of AS Water Tank Cleaning',
-  mapQuery: 'AS Water Tank Cleaning, Lucknow, Uttar Pradesh',
-  fallbackAddressQuery: 'Lucknow, Uttar Pradesh',
+    'Hello Verma Associates, I would like to enquire about your water tank cleaning services.',
+  mapTitle: 'Map of Verma Associates - WATER TANK CLEAN SERVICE',
+  mapQuery:
+    'Verma Associates - WATER TANK CLEAN SERVICE, F 2270, Block F, Rajajipuram, Lucknow, Uttar Pradesh 226017',
+  fallbackAddressQuery:
+    'Block F, Rajajipuram, Lucknow, Uttar Pradesh 226017',
 } as const;
 
 export function buildWhatsappUrl(customMessage?: string): string {
@@ -176,7 +176,7 @@ export const WHY_CHOOSE_POINTS = [
     number: '03',
     title: 'Convenient appointment scheduling',
     description:
-      'Appointments are arranged across Lucknow around your household or commercial water usage (Open · Closes 5:30 AM Mon).',
+      'Appointments are arranged across Rajajipuram and Lucknow by phone or WhatsApp around your household or commercial water usage.',
   },
   {
     number: '04',
@@ -286,12 +286,12 @@ export const FAQ_ITEMS: FaqItem[] = [
     id: 'faq-res-comm',
     question: 'Do you provide residential and commercial services?',
     answer:
-      'Yes. AS Water Tank Cleaning serves independent houses, apartment complexes, residential societies, offices, shops, and commercial properties across Lucknow, with scheduling arranged to reduce interruption to daily water use.',
+      'Yes. Verma Associates serves independent houses, apartment complexes, residential societies, offices, shops, and commercial properties across Rajajipuram and Lucknow, with scheduling arranged to reduce interruption to daily water use.',
   },
   {
     id: 'faq-booking',
     question: 'How can I book an appointment?',
     answer:
-      'You can enquire directly on WhatsApp using the WhatsApp button on this page, call us at 073073 33836 (Open · Closes 5:30 AM Mon), or fill in the enquiry form below to organize your tank details before messaging us.',
+      'You can enquire directly on WhatsApp using the WhatsApp button on this page, call us at 098765 76861 to confirm available hours, or fill in the enquiry form below to organize your tank details before messaging us.',
   },
 ];

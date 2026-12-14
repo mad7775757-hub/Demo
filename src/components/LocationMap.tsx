@@ -9,7 +9,7 @@ import {
   useMap,
   useMapsLibrary,
 } from '@vis.gl/react-google-maps';
-import {Clock, ExternalLink, MapPin, Phone, Star} from 'lucide-react';
+import {Clock, ExternalLink, MapPin, Phone} from 'lucide-react';
 import {SITE_CONFIG} from '../config/siteConfig';
 
 const INDIA_DEFAULT_CENTER = {lat: 20.5937, lng: 78.9629};
@@ -199,21 +199,11 @@ function BusinessPlaceMarker({
             <p className="text-sm font-bold text-[#12304A]">
               {resolvedPlace.name}
             </p>
-            <p className="text-xs font-semibold text-[#12304A] flex items-center gap-1">
-              <span>{SITE_CONFIG.ratingValue}</span>
-              <Star
-                className="w-3 h-3 fill-[#16A6B6] text-[#16A6B6]"
-                aria-hidden="true"
-              />
-              <span className="font-normal text-[#263746]/80">
-                ({SITE_CONFIG.reviewCount} reviews)
-              </span>
-            </p>
             <p className="text-xs leading-relaxed text-[#263746]">
               {resolvedPlace.formattedAddress}
             </p>
             <p className="text-xs font-medium text-[#16A6B6]">
-              {SITE_CONFIG.workingHours} · {SITE_CONFIG.phoneDisplay}
+              {SITE_CONFIG.phoneDisplay} · {SITE_CONFIG.workingHours}
             </p>
             <a
               href={resolvedPlace.googleMapsUri ?? directionsFallbackUrl}
@@ -254,16 +244,6 @@ export function LocationMap() {
             <h3 className="text-lg sm:text-xl font-bold text-[#12304A]">
               {SITE_CONFIG.mapTitle}
             </h3>
-            <span className="inline-flex items-center gap-1 px-2.5 py-0.5 text-xs font-semibold text-[#12304A] bg-slate-100 rounded-md">
-              <span>{SITE_CONFIG.ratingValue}</span>
-              <Star
-                className="w-3 h-3 fill-[#16A6B6] text-[#16A6B6]"
-                aria-hidden="true"
-              />
-              <span className="text-[#263746]/80 font-medium">
-                ({SITE_CONFIG.reviewCount} reviews)
-              </span>
-            </span>
             <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 text-xs font-semibold text-[#12304A] bg-[#16A6B6]/15 rounded-md">
               <Clock className="w-3.5 h-3.5 text-[#16A6B6]" aria-hidden="true" />
               <span>{SITE_CONFIG.workingHours}</span>

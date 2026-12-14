@@ -13,7 +13,7 @@ export function WhyChooseSection({onQuoteClick}: WhyChooseSectionProps) {
           {/* Left Column: Core Service Standards */}
           <div className="lg:col-span-6 flex flex-col justify-center">
             <p className="text-sm font-medium text-[#16A6B6] mb-2">
-              Why Choose AS Water Tank Cleaning
+              Why Choose Verma Associates
             </p>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-[#12304A] [text-wrap:balance] mb-4">
               Careful Cleaning. Cleaner Storage.
